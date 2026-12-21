@@ -2,7 +2,7 @@
 
 Apps simples que rodam direto no navegador do celular. HTML, CSS e JavaScript puros, sem instalação nem compilação.
 
-**Abrir:** https://jeandalberto-jcdb.github.io/apps-jeanfran/
+**Abrir:** https://jeanfran.dalbit.tech/
 
 ## Apps
 

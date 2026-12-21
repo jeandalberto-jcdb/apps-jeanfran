@@ -1,9 +1,9 @@
 // Busca sempre a versão nova na internet; sem sinal (ou com sinal muito fraco),
 // usa a última versão guardada no aparelho.
 const PREFIXO = 'apps-jeanfran-';
-const CACHE = PREFIXO + 'v1';
+const CACHE = PREFIXO + 'v2';
 const ARQUIVOS = [
-  './', 'estilo.css', 'inicio.js', 'apps.js', 'icone.png',
+  './', 'estilo.css', 'inicio.js', 'apps.js', 'icone-casal.png',
   'comparador/', 'comparador/comparador.css', 'comparador/comparador.js', 'comparador/calculo.js',
 ];
 
