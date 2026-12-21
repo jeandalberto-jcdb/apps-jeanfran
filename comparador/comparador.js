@@ -89,10 +89,12 @@ function atualizar() {
 
 function mostrarResultado(r, nomes) {
   const pronto = r.situacao === 'ok' || r.situacao === 'empate';
-  $('resultado').classList.toggle('pronto', pronto);
-  $('vencedor').hidden = !pronto;
   $('economia').textContent = '';
   if (!pronto) {
+    $('rotulo').textContent = 'Qual sai mais barato?';
+    $('nome-vencedor').textContent = '';
+    $('valor').textContent = 'R$ –';
+    $('valor-base').textContent = '';
     $('detalhe').textContent = r.situacao === 'misturado'
       ? 'Não dá para comparar peso, volume e unidade entre si. Use o mesmo tipo em todos os produtos.'
       : r.preenchidos === 1

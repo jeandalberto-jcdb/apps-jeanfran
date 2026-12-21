@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#14100d">
-<title>Comparar preços</title>
+<meta name="theme-color" content="#f26500">
+<title>Comparar Preços</title>
 <link rel="icon" href="../icone-casal.png">
 <link rel="apple-touch-icon" href="../icone-casal.png">
 <link rel="stylesheet" href="../estilo.css">
@@ -17,17 +17,18 @@
     <a href="../" aria-label="Voltar para a página inicial">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></svg>
     </a>
-    <h1>Comparar preços</h1>
+    <h1>Comparar Preços</h1>
     <button type="button" id="limpar" class="texto">Limpar</button>
   </header>
 
   <section id="resultado" class="resultado" aria-live="polite">
-    <div id="vencedor" class="vencedor" hidden>
-      <div><span id="rotulo"></span><strong id="nome-vencedor"></strong></div>
-      <div class="valor"><span id="valor"></span><small id="valor-base"></small></div>
+    <span id="rotulo" class="rotulo"></span>
+    <strong id="nome-vencedor" class="nome-vencedor"></strong>
+    <div class="valor"><span id="valor"></span><small id="valor-base"></small></div>
+    <div class="explicacao">
+      <div id="detalhe"></div>
+      <div id="economia"></div>
     </div>
-    <div id="detalhe" class="detalhe"></div>
-    <div id="economia" class="detalhe"></div>
   </section>
 
   <div id="produtos" class="produtos"></div>

@@ -21,11 +21,8 @@ for (const app of apps) {
   const nome = document.createElement('span');
   nome.className = 'app-nome';
   nome.textContent = app.nome;
-  const descricao = document.createElement('span');
-  descricao.className = 'app-descricao';
-  descricao.textContent = app.descricao;
 
-  link.append(quadro, nome, descricao);
+  link.append(quadro, nome);
   const item = document.createElement('li');
   item.append(link);
   lista.append(item);
