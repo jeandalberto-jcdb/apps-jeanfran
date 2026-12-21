@@ -1,0 +1,54 @@
+.comparador { display: flex; flex-direction: column; gap: 14px; }
+.topo { display: flex; align-items: center; gap: 8px; }
+.topo h1 { flex: 1; margin: 0; font-size: 20px; line-height: 26px; text-align: center; }
+.topo a {
+  display: grid; place-items: center; width: 44px; height: 44px;
+  border-radius: 14px; background: var(--botao); color: var(--texto);
+}
+svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.texto { min-height: 44px; padding: 0 4px; border: 0; background: none; color: var(--laranja-claro); font-size: 15px; }
+
+.resultado {
+  padding: 16px 18px; border: 1px solid var(--borda); border-radius: 24px;
+  background: var(--botao); font-size: 16px; line-height: 23px;
+}
+.resultado.pronto { border-color: var(--laranja); background: var(--laranja); color: var(--sobre-laranja); }
+.vencedor {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 4px 12px;
+  margin-bottom: 10px; padding-bottom: 10px; border-bottom: 1px solid #b04c05;
+}
+.vencedor > div:first-child { min-width: 0; }
+.vencedor span { display: block; font-size: 15px; line-height: 20px; }
+.vencedor strong { display: block; font-size: 24px; line-height: 30px; overflow-wrap: anywhere; }
+.vencedor .valor { white-space: nowrap; }
+.vencedor .valor span { display: inline; font-size: 32px; line-height: 34px; font-weight: 800; letter-spacing: -.5px; }
+.vencedor .valor small { margin-left: 4px; font-size: 17px; font-weight: 600; }
+.detalhe:empty { display: none; }
+
+.produtos { display: flex; flex-direction: column; gap: 14px; }
+.produto { padding: 12px 14px 8px; border: 2px solid #3a2e26; border-radius: 22px; background: var(--cartao); }
+.produto.vence { border-color: var(--laranja); background: #2a1c12; }
+.linha-nome { display: flex; gap: 8px; margin-bottom: 8px; }
+.nome {
+  flex: 1; min-width: 0; height: 44px; padding: 0 4px; border: 0; border-radius: 8px;
+  background: none; font-size: 18px; font-weight: 650;
+}
+::placeholder { color: #a89a90; opacity: 1; font-weight: 400; }
+.remover { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: var(--texto2); }
+.campos { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 8px; }
+.produto label { font-size: 14px; line-height: 18px; color: var(--texto2); }
+.produto label input, .produto select {
+  display: block; width: 100%; min-width: 0; height: 50px; margin-top: 4px; padding: 0 12px;
+  border: 1px solid var(--borda-campo); border-radius: 14px;
+  background: var(--fundo); color: var(--texto); font-size: 20px; font-weight: 600;
+}
+.produto select { padding: 0 6px; font-size: 18px; font-weight: 400; }
+.produto input[aria-invalid=true] { border: 2px solid #ff8f8f; }
+.pacote { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
+.pacote input { width: 96px !important; margin: 0 !important; }
+.rodape { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 48px; margin-top: 4px; }
+.por-base { font-size: 17px; line-height: 22px; font-weight: 650; }
+.vence .por-base { color: #ff9a4d; }
+.por-base small { display: block; font-size: 14px; line-height: 18px; font-weight: 400; color: var(--texto2); }
+.rodape button { flex-shrink: 0; }
+.adicionar { min-height: 54px; border: 1px solid var(--borda-campo); border-radius: 18px; background: var(--botao); font-size: 17px; font-weight: 600; }

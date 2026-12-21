@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14100d">
+<title>Comparar preços</title>
+<link rel="icon" href="../icone.png">
+<link rel="apple-touch-icon" href="../icone.png">
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="comparador.css">
+<script type="module" src="comparador.js"></script>
+</head>
+<body>
+<main class="pagina comparador">
+  <header class="topo">
+    <a href="../" aria-label="Voltar para a página inicial">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></svg>
+    </a>
+    <h1>Comparar preços</h1>
+    <button type="button" id="limpar" class="texto">Limpar</button>
+  </header>
+
+  <section id="resultado" class="resultado" aria-live="polite">
+    <div id="vencedor" class="vencedor" hidden>
+      <div><span id="rotulo"></span><strong id="nome-vencedor"></strong></div>
+      <div class="valor"><span id="valor"></span><small id="valor-base"></small></div>
+    </div>
+    <div id="detalhe" class="detalhe"></div>
+    <div id="economia" class="detalhe"></div>
+  </section>
+
+  <div id="produtos" class="produtos"></div>
+  <button type="button" id="adicionar" class="adicionar">Adicionar produto</button>
+</main>
+
+<template id="modelo">
+  <section class="produto">
+    <div class="linha-nome">
+      <input class="nome" type="text" maxlength="40" autocomplete="off" enterkeyhint="next">
+      <button type="button" class="remover" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="campos">
+      <label>Preço (R$)<input class="preco" type="text" inputmode="decimal" autocomplete="off" placeholder="0,00"></label>
+      <label>Quantidade<input class="quantidade" type="text" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label>Unidade
+        <select class="unidade">
+          <option>kg</option><option>g</option><option>L</option><option>ml</option><option>un</option>
+        </select>
+      </label>
+    </div>
+    <label class="pacote" hidden><span>Quantos itens no pacote?</span><input class="itens" type="text" inputmode="numeric" autocomplete="off" placeholder="12"></label>
+    <div class="rodape">
+      <span class="por-base"></span>
+      <button type="button" class="texto alternar-pacote" aria-expanded="false">Pacote com vários?</button>
+    </div>
+  </section>
+</template>
+</body>
+</html>
